@@ -1,0 +1,394 @@
+body{
+    background-color: black;
+}
+.shine{
+    position: fixed;
+    margin-top: -210%;
+    width: 1400px;
+    height: 1380px;
+    transition: none;
+    z-index: 30;
+    animation: animate 0.3s linear 1;
+}
+.s{
+    position: fixed;
+    width: 1400px;
+    height: 690px;
+    margin: -10px 0 0 -50px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(100%);
+    }
+    100%{ 
+        transform: translateY(210%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.quitte{
+    width: 220px;
+    height: 80px;
+    overflow: hidden;
+    position: fixed;
+    margin-top: -190px;
+  }
+  .back{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgb(43, 42, 42);
+    border: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-size: 30px;
+    overflow: hidden;
+    background-image: url("../photo/contact.png");
+    background-size: cover;
+  }
+  .word3{
+    margin: 20px 0 0 -50px;
+    position: absolute;
+  }
+  .fade{
+    width: 200px;
+    height: 80px;
+    border-radius: 80px;
+    margin-left: -220px;
+    transition: 1s all;
+  }
+  .back:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: 0;
+  }
+  .back:hover{
+    background-image: none;
+    overflow: visible;
+    background-color: #0099FF;
+  
+  }
+  .back:hover .quitte:not(hover){
+    overflow: visible;
+  }
+.poursuivant{
+    width: 250px;
+    height: 250px;
+    border: 1px solid transparent;
+    margin: 200px auto;
+}
+.mot{
+    width: 90px;
+    height: 40px;
+    position: absolute;
+    z-index: 2;
+    border: 1px solid transparent;
+    background-color: transparent;
+    margin-left: 80px;
+    margin-top: 100px;
+    text-align: center;
+}
+p{
+    color: white;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-shadow: 0px 2px 5px blue;
+    margin-top: 10px;
+    animation: fadein 2s linear infinite ;
+}
+@keyframes rotate1{
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+@keyframes rotate2{
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(-360deg);}
+}
+@keyframes fadein {
+    0% ,40% ,50% ,100% { opacity: 0;}
+    90% { opacity: 5;}
+}
+.cercle1{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 6px solid #0099FF;
+    background-color: #0099FF;
+    z-index: 1;
+    position: absolute;
+    margin-top: 70px;
+    margin-left: 70px;
+    box-shadow: 0px 0px 5px aqua;
+    animation: rotate1 2s infinite linear;
+}
+.cercle2{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border-top: 6px solid darkcyan;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid darkcyan;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 1;
+    position: absolute;
+    margin-top: 40px;
+    margin-left: 40px;
+    animation: rotate2 2s infinite linear;
+}
+.cercle3{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 6px solid transparent;
+    background-color: transparent;
+    z-index: 1;
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 10px;
+    animation: rotate1 2s infinite linear;
+}
+.cercle4{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid aqua;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 2;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+}
+.cercle5{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid black;
+    background-color: transparent;
+    z-index: 3;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(2deg);
+}
+.cercle6{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid black;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 3;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(-2deg);
+}
+.cercle7{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid aqua;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 4;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(15deg);
+}
+.cercle8{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid black;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 5;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(-15deg);
+}
+.cercle9{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid aqua;
+    border-left: 6px solid transparent;
+    background-color: transparent;
+    z-index: 6;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(2deg);
+}
+.cercle10{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid black;
+    background-color: transparent;
+    z-index: 7;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(-5deg);
+}
+.cercle11{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border-top: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 6px solid aqua;
+    background-color: transparent;
+    z-index: 7;
+    position: absolute;
+    margin-top: -6px;
+    margin-left: -6px;
+    transform: rotate(15deg);
+}
+.bordel1{
+    width: 0px;
+    height: 0px;
+    border: 3px solid aqua;
+    background-color: aqua;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-30deg);
+    margin-top: 10.8px;
+    margin-left: 48px;
+}
+.bordel2{
+    width: 0px;
+    height: 0px;
+    border: 3px solid aqua;
+    background-color: aqua;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-33deg);
+    margin-top: 13px;
+    margin-left: 44.5px;
+}
+.bordel3{
+    width: 0px;
+    height: 0px;
+    border: 3px solid aqua;
+    background-color: aqua;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-36deg);
+    margin-top: 16px;
+    margin-left: 40.5px;
+}
+.bordel4{
+    width: 0px;
+    height: 0px;
+    border: 3px solid aqua;
+    background-color: aqua;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-39deg);
+    margin-top: 19px;
+    margin-left: 36.5px;
+}
+.bordel5{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-42deg);
+    margin-top: 22.5px;
+    margin-left: 32px;
+}
+.bordel6{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-45deg);
+    margin-top: 25.5px;
+    margin-left: 28.5px;
+}
+.bordel7{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-47deg);
+    margin-top: 27.5px;
+    margin-left: 26.5px;
+}
+.bordel8{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-50deg);
+    margin-top: 30.5px;
+    margin-left: 24px;
+}
+.bordel9{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-53deg);
+    margin-top: 33.5px;
+    margin-left: 21px;
+}
+.bordel10{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-55deg);
+    margin-top: 36.5px;
+    margin-left: 18.5px;
+}
+.bordel11{
+    width: 0px;
+    height: 0px;
+    border: 3px solid black;
+    background-color: black;
+    position: absolute;
+    z-index: 10;
+    transform: rotate(-57deg);
+    margin-top: 39.5px;
+    margin-left: 16px;
+}

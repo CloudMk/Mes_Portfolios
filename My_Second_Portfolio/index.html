@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <!-- <link rel="stylesheet" href="../../../JAVASCIRPT/FrameWork/fontawesome-free-6.6.0-web/css/all.min.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.j@2.0.15/dist/typed.umd.js"></script>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Myraid</a>
+        <nav class="navbar">
+            <a href="#home" style="--i:1">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#services" style="--i:3">Service</a>
+            <a href="#skills" style="--i:4">Skill</a>
+            <a href="#portfolio" style="--i:5">Portfolio</a>
+            <a href="#contact" style="--i:6">Contact</a>
+        </nav>
+    </header>
+    <!-- Slide Background -->
+     <div class="bars-animation">
+        <div class="bar" style="--move:6;"></div>
+        <div class="bar" style="--move:5;"></div>
+        <div class="bar" style="--move:4;"></div>
+        <div class="bar" style="--move:3;"></div>
+        <div class="bar" style="--move:2;"></div>
+        <div class="bar" style="--move:1;"></div>
+     </div>
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Mampionona</h1>
+            <h3>
+                And I'm a
+                <!-- class="text" for the js-->
+                <span style="--change:4;" data-text="Blogger">Blogger</span>
+                <span style="--change:3;" data-text="Frontend Developer">Frontend Developer</span>
+                <span style="--change:2;" data-text="YouTuber">YouTuber</span>
+                <span style="--change:1;" data-text="Web Developer">Web Developer</span>
+            </h3>
+            <p>I'm a web Designer with exentensive experience for over 3 years.
+                <br>expertise is to create and website design, Frontend design, and many more...
+            </p>
+            <div class="home-sci">
+                <a href="#" style="--i:7"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" style="--i:8"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="--i:9"><i class="fab fa-youtube"></i></a>
+                <a href="#" style="--i:10"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+        <!-- Profil -->
+        <main class="should_there">
+            <div class="home-img">
+                <div class="img-box">
+                    <div class="img-items">
+                        <img src="image/me.jpg" alt="Your Profil"/>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="image/me.jpg" alt="Your Profil"/>
+        </div>
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <h4>Full Stack Developer!</h4>
+            <p>I am a skilled web designer with over 3 years of experience in the industry. My passion lies in creating
+                captivating website designs and implementing them through frontend development. I take pride in staying
+                up-to-date with current design trends and leveraging my creativity to produce visually appealing and
+                user-friendly websites. Throughout my career, I have developed a deep understanding of user experience 
+                (UX) and user interface (UI) principles. By putting myself in the shoes of the end-users, I strive to 
+                create intuitive and seamless browsing experiences. I believe that a well-designed website should not
+                only look visually appealing but also provide a smooth and enjoyable interaction for visitors. When 
+                starting a new project, I thoroughy research and analyse the target audience and the client's specific
+                requirements. This enables me to tallor my designs to meet their expectations and deliver a
+                unique online presence that aligns with their brand identify..
+            </p>
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+    </section>
+    <section class="services" id="services">
+        <div class="container">
+            <h1 class="sub-title">My <span>Services</span></h1>
+            <div class="services-list">
+                <div>
+                    <i class="fas fa-laptop-code" style="color: #00eeff;"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo est dolor possimus ex ducimus id 
+                        autem nulla dolorum, voluptate unde soluta deserunt at quisquam porro incidunt dignissimos laborum 
+                        blanditiis accusamus!
+                    </p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+                <div>
+                    <i class="fa fa-user-xmark" style="color: #00eeff;"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo est dolor possimus ex ducimus id 
+                        autem nulla dolorum, voluptate unde soluta deserunt at quisquam porro incidunt dignissimos laborum 
+                        blanditiis accusamus!
+                    </p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+                <div>
+                    <i class="fas fa-drafting-compass" style="color: #00eeff;"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo est dolor possimus ex ducimus id 
+                        autem nulla dolorum, voluptate unde soluta deserunt at quisquam porro incidunt dignissimos laborum 
+                        blanditiis accusamus!
+                    </p>
+                    <a href="#" class="read">learn more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <h1 class="sub-title">My <span>Skills</span></h1>
+    <section class="sect">
+        <div class="container1" id="skills">
+            <h1 class="heading1">Technical Skills</h1>
+            <div class="technical-bars">
+                <div class="progress">
+                    <i class="fab fa-html5" style="color: #c95d2e;"></i>
+                    <div class="info">
+                        <span>HTML</span>
+                    </div>
+                    <div class="progress-line html">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="progress">
+                    <i class="fab fa-css3" style="color: #b0bc1e;"></i>
+                    <div class="info">
+                        <span>CSS</span>
+                    </div>
+                    <div class="progress-line css">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="progress">
+                    <i class="fab fa-js" style="color: #c32ec9;"></i>
+                    <div class="info">
+                        <span>Javascript</span>
+                    </div>
+                    <div class="progress-line javascript">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="progress">
+                    <i class="fab fa-python"" style="color: #69bcbc;"></i>
+                    <div class="info">
+                        <span>Python</span>
+                    </div>
+                    <div class="progress-line python">
+                        <span></span>
+                    </div>
+                </div>
+                <div class="progress">
+                    <i class="fab fa-react" style="color: #00eeff;"></i>
+                    <div class="info">
+                        <span>React</span>
+                    </div>
+                    <div class="progress-line react">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container1 contre">
+            <h1 class="heading1 head1">Professional Skills</h1>
+            <div class="radial-bars">
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-1" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">90%</div>
+                <div class="text">Creativity</div>
+            </div>
+            <div class="radial-bars">
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-2" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">65%</div>
+                <div class="text">Communication</div>
+            </div>
+            <div class="radial-bars">
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-3" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">75%</div>
+                <div class="text">Problem Solving</div>
+            </div>
+            <div class="radial-bars">
+                <svg x="0px" y="0px" viewBox="0 0 200 200">
+                    <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
+                    <circle class="path path-4" cx="100" cy="100" r="80"></circle>
+                </svg>
+                <div class="percentage">85%</div>
+                <div class="text">Teamwork</div>
+            </div>
+        </div>
+    </section>
+    <section class="sect2">
+        <div id="portfolio" class="project">
+            <div class="main-text" id="project">
+                <h2>Latest <span>Project</span></h2>
+
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpaper (14).jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpaper (19).jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpaper (11).jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpaper (10).jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpapermk.jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-content">
+                    <div class="row">
+                        <img src="image/wallpaperflare.com_wallpaper (29).jpg" alt=""/>
+                        <div class="layer">
+                            <h5>UI/UX Design</h5>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam voluptates deleniti eligendi numquam 
+                                ipsum quam commodi ut libero quasi illum hic, ea fuga sapiente. Ducimus quidem omnis veritatis perferendis
+                                maxime.
+                            </p>
+                            <a href="#"><i class="fab fa-elementor"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2>Contact <span>Me</span></h2>
+            <h4>Let's work Together</h4>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, culpa placeat! Ducimus eius eligendi delectus a, 
+                eveniet veritatis exercitationem facilis nesciunt, ipsum consequatur sequi. Eum maiores voluptatem quod in nobis?
+            </p>
+            <div class="contact-list">
+                <li><i class="fas fa-envelope"> </i> contact@gmail.com</li>
+                <li><i class="fa fa-phone"></i> 0123456789</li>
+            </div>
+            <div class="contact-icons">
+                <a href="#" style="--left: 1;"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" style="--left: 2;"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="--left: 3;"><i class="fab fa-youtube"></i></a>
+                <a href="#" style="--left: 4;"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="#">
+                <input type="text" placeholder="Enter Your Name" required/>
+                <input type="email" placeholder="Enter Your Email" required/>
+
+                <input type="text" placeholder="Enter Your Subject"/>
+                <textarea name="" id="" cols="40" rows="10" placeholder="Enter Your Message" required></textarea>
+                <input type="submit" value="Submit" class="send"/>
+            </form>
+        </div>
+    </section>
+    <div class="last-text">
+        Developed with love by Santatra Mickaël © 2025
+    </div>
+    <a href="#home" class="top"><i class="fas fa-turn-up"></i></a>
+    <script src="main.js"></script>
+</body>
+</html>

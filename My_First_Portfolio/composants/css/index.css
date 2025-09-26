@@ -1,0 +1,279 @@
+body{
+    background-color: black;
+}
+.shine{
+    position: fixed;
+    margin-top: -210%;
+    width: 1400px;
+    height: 1380px;
+    transition: none;
+    animation: animate 0.3s linear 1;
+    z-index: 30;
+}
+.s{
+    position: fixed;
+    width: 1400px;
+    height: 690px;
+    margin: -10px 0 0 -50px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(100%);
+    }
+    100%{ 
+        transform: translateY(210%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.quitte{
+    width: 220px;
+    height: 80px;
+    overflow: hidden;
+    position: fixed;
+    margin: 10px auto;
+}
+.back{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgb(43, 42, 42);
+    border: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-size: 30px;
+    overflow: hidden;
+    background-image: url("../photo/home2.png");
+    background-size: cover;
+}
+.word3{
+    margin: 20px 0 0 0px;
+    position: absolute;
+}
+.fade{
+    width: 200px;
+    height: 80px;
+    border-radius: 80px;
+    margin-left: -220px;
+    transition: 1s all;
+}
+.back:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: 0;
+}
+.back:hover{
+    background-image: none;
+    overflow: visible;
+    background-color: #0099FF;
+
+}
+.back:hover .quitte:not(hover){
+    overflow: visible;
+}
+.tout {
+    width: 750px;
+    height: 850px;
+    border: 2px solid black;
+    background-color: whitesmoke;
+    margin: 20px auto;
+}
+.gauche {
+    width: 280px;
+    height: 810px;
+    border: none;
+    background-color: #0099FF;
+    margin-left: 15px;
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(15, 16, 90, 0.9);
+}
+.droite {
+    width: 414px;
+    height: 810px;
+    border: 3px solid #0099FF;
+    border-radius: 2px;
+    background-color: #0099FF;
+    float: right;
+    position: relative;
+    margin-top: -810px;
+    margin-right: 15px;
+    background-image: linear-gradient(to right, transparent 0%, whitesmoke);
+}
+.photo {
+    width: 160px;
+    height: 160px;
+    border: 4px double rgb(5, 32, 83);
+    margin: 20px 100px 0 50px;
+    box-shadow: 0 0 30px black inset;
+    background-image: url("../photo/me.jpg");
+    background-size: cover;
+    overflow: hidden;
+    border-radius: 50%;
+}
+.signe {
+    width: 250px;
+    height: 250px;
+    border: none;
+    background-image: linear-gradient(to right, transparent 0%, #FFF6);
+    animation: shine 4s linear infinite;
+}
+@keyframes shine {
+    0%, 10%, 20%, 30%, 40%, 50%, 60%  {
+       transform: rotate(45deg) translateX(-150%);
+   }
+   70%, 80%, 90%, 100% {
+       transform: rotate(45deg) translateX(150%);
+   }
+ }	
+.a_rempli {
+    color: black;
+    font-family: cursive;
+    font-size: large;
+    margin-left: 10px;
+}
+.repons {
+    color: rgb(12, 12, 12);
+    font-family: fantasy;
+}
+.a_remplie {
+    font-family: monospace;
+    font-size: 20px;
+    text-indent: 15px;
+}
+.reponses {
+    text-align: justify;
+    font-family: sans-serif ;
+    color: black;
+    margin: 0 10px 0 10px;
+}
+header {
+    text-align: center;
+}
+.exp {
+    font-family: monospace;
+    font-size: 20px; 
+    text-decoration: underline; 
+}
+ul {
+    text-align: left;
+    text-indent: -40px;
+    list-style: none;
+}
+li {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15.5px;
+}
+ol {
+    text-indent: -30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.barre {
+    width: 100px;
+    height: 6px;
+    border: 1px solid black;
+    background-color: transparent;
+    margin-left: 80px;
+    margin-top: -10px;
+    position: absolute;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.signe2 {
+    width: 100px;
+    height: 6px;
+    border: none;
+    background-image: linear-gradient(to right, transparent 0%, #FFF6);
+    animation: shines 3s linear infinite;
+}
+@keyframes shines {
+    0% {
+        transform: rotate(0deg) translateX(-150%);
+    }
+    100% {
+        transform: rotate(0deg) translateX(150%);
+    }
+}
+.expr1 {
+    width: 90px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.expr2 {
+    width: 40px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.expr3 {
+    width: 10px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.expr4 {
+    width: 20px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.expr5 {
+    width: 50px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.barre2 {
+    width: 100px;
+    height: 6px;
+    border: 1px solid black;
+    background-color: transparent;
+    margin-left: 110px;
+    margin-top: -10px;
+    position: absolute;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.expr6 {
+    width: 25px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.expr7 {
+    width: 60px;
+    height: 6px;
+    border: none;
+    background-color: black;
+    overflow: hidden;
+}
+.certificat {
+    margin-left: 20px;
+}
+.relique {
+    text-indent: 5px;
+    font-size: 12px;
+    font-family: sans-serif;
+}
+.repos {
+    margin-left: 20px;
+    font-family: cursive;
+}
+.gauche:hover > .photo:not(:hover) {
+        filter: blur(10px);
+        transform: scale(0.9, 0.9);
+}
+.gauche:hover > .reponses:not(:hover) {
+    filter: blur(10px);
+    transform: scale(0.9, 0.9);
+}

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Portfolio Website HTML CSS and Javascript</title>
+    <!-- <link rel="stylesheet" href="../../../JAVASCIRPT/FrameWork/fontawesome-free-6.6.0-web/css/all.min.css">  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="cover cover-left"></div>
+        <div class="cover cover-right"> </div> 
+
+        <div class="book">
+            <!-- profile page -->
+            <div class="book-page page-left">
+                <div class="profile-page">
+                    <img src="images/boy2.png" alt="Me">
+                    <h1>Nirina Mickaël</h1>
+                    <h3>Web Developer</h3>
+
+		    <div class="social-media">
+    			<a href="https://www.facebook.com" target="_blank">
+        			<i class="fab fa-facebook-f"></i>
+    			</a>
+    			<a href="https://twitter.com" target="_blank">
+        			<i class="fab fa-twitter"></i>
+    			</a>
+    			<a href="https://www.linkedin.com target="_blank">
+        			<i class="fab fa-linkedin"></i>
+    			</a>
+    			<a href="https://www.instagram.com" target="_blank">
+        			<i class="fab fa-instagram"></i>
+    			</a>
+		    </div>
+                    <p>
+                        Hi, I'm Nirina Mickaël, a web Developer. Lorem ipsum 
+                        dolor, sit amet consectetur adipisicing elit. Eum earum 
+                        sint, est ab unde nesciunt explicabo enim commodi 
+                        recusandae asperiores cumque ratione autem 
+                        consequatur! Eos eaque nam omnis commodi 
+                        excepturi.
+                    </p>
+
+                    <div class="btn-box">
+                        <a href="CV-Docx/CV_etudiant_stage.pdf" download="Mon_CV_Stage.pdf" class="btn">Download CV</a>
+                        <a href="#" class="btn contact-me">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- page 1 & 2 -->
+            <div class="book-page page-right turn debug" id="turn-1">
+                <!-- page 1 (work experince) -->
+                <div class="page-front">
+                    <h1 class="title">Work Experience</h1>
+
+                    <div class="workeduc-box">
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2020 - 2021</span>
+                            <h3>Web Developer - Company</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2021 - 2022</span>
+                            <h3>Web Developer - Company</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2022 - 2023</span>
+                            <h3>Web Developer - Company</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <span class="number-page">1</span>
+
+                    <!-- next button -->
+                    <span class="nextprev-btn" data-page="turn-1">
+                    <i class="fa fa-chevron-right"></i>
+                    </span>
+                </div>
+                
+                <!-- page 2 (education) -->
+                <div class="page-back">
+                    <h1 class="title">Education</h1>
+
+                    <div class="workeduc-box">
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2017 - 2018</span>
+                            <h3>Master Degree - University</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2018 - 2019</span>
+                            <h3>Master Degree - University</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    
+                        <div class="workeduc-content">
+                            <span class="year"> <i class="fas fa-calendar"></i> 2019 - 2020</span>
+                            <h3>Master Degree - University</h3>
+                            <p>
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                Aliquam minus sit obcaecati soluta eaque, fugiat rem amet 
+                                a reiciendis repellat ratione quibusdam sequi incidunt non.
+                            </p>
+                        </div>
+                    </div>
+
+                    <span class="number-page">2</span>
+
+                    <!--prev button -->
+                    <span class="nextprev-btn back" data-page="turn-1">
+                        <i class="fa fa-chevron-left"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- page 3 & 4 -->
+            <div class="book-page page-right turn" id="turn-2">
+                <!-- page 3 (my services) -->
+                <div class="page-front">
+                    <h1 class="title">My Services</h1>
+
+                    <div class="services-box">
+                        <div class="services-content">
+                            <i class="fas fa-code"></i>
+                            <h3>Web Development</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+
+                        <div class="services-content">
+                            <i class="fas fa-pen"></i>
+                            <h3>Creative Design</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+
+                        
+                        <div class="services-content">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Digital Marketing</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+                        
+                        <div class="services-content">
+                            <i class="fas fa-search"></i>
+                            <h3>SEO</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                            <a href="#" class="btn">Read More</a>
+                        </div>
+
+                        <span class="number-page">3</span>
+
+                        <!-- next button -->
+                        <span class="nextprev-btn" data-page="turn-2">
+                        <i class="fa fa-chevron-right"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- page 4 (my skills) -->
+                <div class="page-back">
+                    <h1 class="title">My Skills</h1>
+
+                    <div class="skills-box">
+                        <div class="skills-content">
+                            <h3>Front-End</h3>
+                            <div class="content">
+                                <span class="flashlight"><i class="fab fa-html5"></i> HTML</span>
+                                <span class="flashlight"><i class="fab fa-css3"></i> CSS</span>
+                                <span class="flashlight"><i class="fab fa-js"></i> JS</span>
+                                <span class="flashlight"><i class="fab fa-angular"></i> Angular</span>
+                                <span class="flashlight"><i class="fab fa-react"></i> React</span>
+                                <span class="flashlight"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                                <span class="flashlight"><i class="fab fa-slack"></i> Tailwind</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skills-content">
+                            <h3>Back-End</h3>
+                            <div class="content">
+                                <span class="flashlight"><i class="fab fa-python"></i> Python</span>
+                                <span class="flashlight"><i class="fab fa-java"></i> Java</span>
+                                <span class="flashlight"><i class="fab fa-php"></i> PHP</span>
+                                <span class="flashlight"><i class="fab fa-node-js"></i> Node</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skills-content">
+                            <h3>UI/UX Design</h3>
+                            <div class="content">
+                                <span class="flashlight"><i class="fab fa-figma"></i> Figma</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <span class="number-page">4</span>
+
+                    <!--prev button -->
+                    <span class="nextprev-btn back" data-page="turn-2">
+                        <i class="fa fa-chevron-left"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- page 5 & 6 -->
+            <div class="book-page page-right turn"  id="turn-3">
+                <!-- page 5 (latest project or my portfolio) -->
+                <div class="page-front">
+                    <h1 class="title">Latest Project</h1>
+                    
+                    <div class="portfolio-box">
+                        <div class="img-box">
+                            <img src="images/boys.png" alt="All">
+                        </div>
+
+                        <div class="info-box">
+                            <div class="info-title">
+                                <h3>My Brother</h3>
+                                <a href="../../../JAVASCIRPT/L2/Slide_Magic_Effect/index.html" target="_blank">Live Preview <i class="fas fa-share-from-square"></i></a>
+                            </div>
+                            <p class="small-title">Tech Used:</p>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing 
+                                elit. Natus, illum suscipit. Libero blanditiis, possimus 
+                                architecto illo ad rem totam voluptatibus, ipsa porro, 
+                                sed nam dolor facere sunt. Vero, ipsam ab?
+                            </p>
+                        </div>
+    
+                        <div class="btn-box">
+                            <a href="#" class="btn">Source Code</a>
+                            <a href="#" class="btn">More Project</a>
+                        </div>
+                    </div>
+
+                    <span class="number-page">5</span>
+
+                    <!-- next button -->
+                    <span class="nextprev-btn" data-page="turn-3">
+                    <i class="fa fa-chevron-right"></i>
+                    </span>
+
+                </div>
+                
+                <!-- page 6 (my blog) -->
+                 
+                <div class="page-back">
+                    <h1 class="title">My Blog</h1>
+                    
+                    <div class="blog-box">
+                        <div class="blog-content">
+                            <div class="img-title-box">
+                                <div class="img-card">
+                                    <img src="images/web.jpg" alt="Web">
+                                </div>
+                                <h5 class="title-blog">
+                                    Web Accessiblity
+                                </h5>
+                                <a href="#" class="btn"><i class="fab fa-readme"></i> Read More</a>
+                            </div>
+                            <p class="description-box">
+                                One day you feel life is difficult, but then the resultas can be 
+                                very great. In life, you got two options: either sleep and dream 
+                                it or get up and chase them. If you can't find a path, create your own.
+                            </p>
+                        </div>
+
+                        <div class="blog-content">
+                            <div class="img-title-box">
+                                <div class="img-card">
+                                    <img src="images/book.png" alt="Audience">
+                                </div>
+                                <h5 class="title-blog">
+                                    How to Own Audience
+                                </h5>
+                                <a href="#" class="btn"><i class="fab fa-readme"></i> Read More</a>
+                            </div>
+                            <p class="description-box">
+                                Nobody's perfect. We make mistakes. We say wron things.
+                                We fall. We get up. We learn. We grow. We move one. We live.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <span class="number-page">6</span>
+
+                    <!--prev button -->
+                    <span class="nextprev-btn back" data-page="turn-3">
+                        <i class="fa fa-chevron-left"></i>
+                    </span>
+
+                </div>
+            </div>
+
+            <!-- page 7 & 8 -->
+            <div class="book-page page-right turn"  id="turn-4">
+                <!-- page 7 (animation and different photo) -->
+                <div class="page-front gallery">
+                    <h1 class="title"> 
+                        <span id="title-gallery">My Gallery </span>
+                    </h1>
+                    
+                    <button class="btn back-gallery" id="back-gallery"><i class="fa fa-chevron-left"></i> Back</button>
+
+                    <div class="gallery-box">
+                        <!-- Partie 01 show-->
+                        <div class="container" id="container-box">
+                            <div class="cloud">
+                            </div>
+                        </div>
+                        <button class="btn-see" id="btn-see">
+                            <span><i class="fa fa-images"></i> View Gallery</span>
+                            <span><i class="fa fa-images"></i> View Gallery</span>
+                        </button>
+
+                        <!-- Partie 02 hide-->
+                        <div class="gallery-content" id="gallery-content">
+                            <div class="box-image" style="--icon-color: #f00; --bg-image: url('images/love.jpg');">
+                                <i class="fa fa-heart"></i>
+                                <div class="rain-box1"></div>
+                                <span>Love</span>
+                            </div>
+                            <div class="box-image" style="--icon-color: #0ff; --bg-image: url('images/study.jpg');">
+                                <i class="fa fa-graduation-cap"></i>
+                                <div class="rain-box2"></div>
+                                <span>Study</span>
+                            </div>
+                            <div class="box-image" style="--icon-color: #f0f; --bg-image: url('images/pray.jpg');">
+                                <i class="fa fa-book-bible"></i>
+                                <div class="rain-box3"></div>
+                                <span>Pray</span>
+                            </div>
+                            <div class="box-image" style="--icon-color: #0f0; --bg-image: url('images/food.jpg');">
+                                <i class="fa fa-bowl-food"></i>
+                                <div class="rain-box4"></div>
+                                <span>Food</span>
+                            </div>
+                            <div class="box-image" style="--icon-color: #ff0; --bg-image: url('images/work.jpg');">
+                                <i class="fa fa-suitcase"></i>
+                                <div class="rain-box5"></div>
+                                <span>Work</span>
+                            </div>
+                            <div class="box-image" style="--icon-color: #ff7300; --bg-image: url('images/game.jpg');">
+                                <i class="fa fa-gamepad"></i>
+                                <div class="rain-box6"></div>
+                                <span>Game</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <span class="number-page">7</span>
+
+                    <!-- next button -->
+                    <span class="nextprev-btn" data-page="turn-4">
+                    <i class="fa fa-chevron-right"></i>
+                    </span>
+                </div>
+
+                <!-- page 8 (contact me) -->
+                <div class="page-back">
+                    <h1 class="title">Contact Me !</h1>
+                    
+                    <div class="contact-box">
+                        <form action="#">
+                            <input type="text" class="field" placeholder="Full Name" required>
+                            <input type="email" class="field" placeholder="Email Adress" required>
+                            <textarea name="" id="" cols="30" rows="10" class="field" placeholder="Your Message" required></textarea>
+                            <input type="submit" value="Send Message" class="btn">
+                        </form>
+                    </div>
+
+                    <span class="number-page">8</span>
+
+                    <!--prev button -->
+                    <span class="nextprev-btn back" data-page="turn-4">
+                        <i class="fa fa-chevron-left"></i>
+                    </span>
+
+                    <a href="#" class="back-profile">
+                        <p>Profile</p>
+                        <i class="fa fa-user"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

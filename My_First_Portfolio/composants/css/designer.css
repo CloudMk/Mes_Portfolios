@@ -1,0 +1,248 @@
+body{
+    background-color: black;
+    position: relative;
+}
+title{
+    color: black;
+}
+*{
+    display: flex;
+    color: white;
+    cursor: pointer;
+}
+.shine{
+    position: fixed;
+    margin-top: -210%;
+    width: 1400px;
+    height: 1380px;
+    z-index: 30;
+    animation: animate 0.3s linear 1;
+}
+.s{
+    position: fixed;
+    width: 1400px;
+    height: 690px;
+    margin: -10px 0 0 -50px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(100%);
+    }
+    100%{ 
+        transform: translateY(210%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.all{
+    width: 1300px;
+    height: 640px;
+    border: 20px solid #0099FF;
+    margin: -5px 0 0 -35px;
+    border-left: 40px solid #0099FF;
+}
+.m{
+   position: absolute;
+   background-color: black;
+}
+.masque1{
+    width: 1230px;
+    height: 20px;
+    transform: skewX(15deg);
+    margin: -20px 0 0 80px;
+}
+.masque2{
+    width: 1070px;
+    height: 20px;
+    transform: skewX(15deg);
+    margin: 640px 0 0 240px;
+}
+.masque3{
+    width: 20px;
+    height: 680px;
+    margin: -20px 0 0 1300px;
+}
+.image{
+    width: 400px;
+    height: 642px;
+    background-image: url("../photo/No_this.jpg");
+    background-size: cover;
+    border-radius: 20px;
+    margin: -1px 0 0 -20px;
+}
+.description{
+    width: 700px;
+    margin: 71px 0 0 80px;
+    display: block;
+}
+.word1{
+    font: 55px fantasy;
+    color: #0099FF;
+    text-align: left;
+    margin-top: -30px;
+}
+.word2{
+    font: 55px fantasy;
+    color: white;
+    text-indent: 90px;
+    margin-top: -75px;
+}
+h2{
+    font-family: monospace;
+    margin-top: -55px;
+    text-align: left;
+}
+a{
+    text-decoration: none;
+    z-index: 999;
+}
+.touch{
+    width: 300px;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    font-size: 20px;
+    margin-top: 0px;
+    border: 3px solid #0099FF;
+    background-color: transparent;
+    overflow: hidden;
+}
+.error1{
+    position: absolute;
+    z-index: 10;
+}
+.error2{
+    width: 300px;
+    height: 80px;
+    margin-top: 100px;
+    position: absolute;
+}
+.dark1{
+    position: relative;
+    width: 294px;
+    height: 74px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    border-radius: 80px;
+    margin-left: 300px;
+    transition: 1s ease-in-out;
+}
+
+.trafficator{
+    background-color: #0099FF;
+    margin-left: 210px;
+    position: absolute;
+    transition: 1s ease-in-out;
+}
+
+.touch:hover  .dark1:not(hover){
+    margin-left: -6px;
+    transition: 1s all;
+    background-color: #0099FF;
+}
+.touch:hover  .trafficator:not(hover){
+    transform: rotate(-180deg);
+    transition: 1s ease-in-out;
+}
+.arrow1{
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    margin: 35px 0 0 20px;
+}
+.arrow2{
+    border-right: 5px solid white;
+    border-bottom: 5px solid white;
+    border-bottom-right-radius: 4px;
+    width: 20px;
+    height: 20px;
+    margin: 25px 0 0 -23px;
+    transform: rotate(-45deg);
+}
+.menu{
+    width: 80px;
+    height: 500px;
+    display: inline;
+    margin: 71px 0 0 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.t{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    z-index: 10;
+    overflow: hidden;
+}
+.t:hover{
+    overflow: visible;
+}
+.card{
+    overflow: hidden;
+    width: 200px;
+    margin-left: -100px;
+}
+.fade{
+    transition: 1s all;
+    color: transparent;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 10px;
+    font-size: 20px;
+    width: 200px;
+    margin-left: 80px;
+}
+.touch1{
+    margin-left: 100px;
+    background-image: url("../photo/home.png");
+    background-size: cover;
+    background-color: #0099FF;
+}
+.touch1:hover ,.touch2:hover ,.touch3:hover ,.touch4:hover ,.touch5:hover ,.touch6:hover{
+    background-image: none;
+    background-color: #0099FF;
+}
+.touch1:hover .fade:not(hover) ,.touch2:hover .fade:not(hover) ,.touch3:hover .fade:not(hover) ,.touch4:hover .fade:not(hover) ,.touch5:hover .fade:not(hover) ,.touch6:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: -80px;
+    transition: 1s all;
+    color: white;
+}
+.touch2{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/man.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
+.touch3{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/work.png");
+    background-size: 99.5%;
+    background-color: rgb(43, 42, 42);
+}
+.touch4{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/contact.png");
+    background-size: 100%;
+    background-color: rgb(43, 42, 42);
+}
+.touch5{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/ties.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}

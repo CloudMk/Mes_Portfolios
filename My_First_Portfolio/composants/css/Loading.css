@@ -1,0 +1,120 @@
+body{
+  background-color: black;
+}
+.shine{
+  position: fixed;
+  margin-top: -210%;
+  width: 1400px;
+  height: 1380px;
+  animation: animates 0.3s linear 1;
+  z-index: 30;
+}
+.s{
+  position: fixed;
+  width: 1400px;
+  height: 690px;
+  margin: -10px 0 0 -50px;
+}
+@keyframes animates{
+  0%{ 
+      transform: translateY(100%);
+  }
+  100%{ 
+      transform: translateY(210%);
+  }
+}
+.shine1{
+  background-color: #0099FF;
+}
+.shine2{
+  background-color: rgb(43, 42, 42);
+  margin-top: 680px;
+}
+.quitte{
+  width: 220px;
+  height: 80px;
+  overflow: hidden;
+  position: fixed;
+  margin-top: -490px;
+}
+.back{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgb(43, 42, 42);
+  border: none;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: white;
+  font-size: 30px;
+  overflow: hidden;
+  background-image: url("../photo/man.png");
+  background-size: cover;
+}
+.word3{
+  margin: 20px 0 0 -20px;
+  position: absolute;
+}
+.fade{
+  width: 200px;
+  height: 80px;
+  border-radius: 80px;
+  margin-left: -220px;
+  transition: 1s all;
+}
+.back:hover .fade:not(hover){
+  background-color: #0099FF;
+  margin-left: 0;
+}
+.back:hover{
+  background-image: none;
+  overflow: visible;
+  background-color: #0099FF;
+
+}
+.back:hover .quitte:not(hover){
+  overflow: visible;
+}
+.content{
+   margin: 500px 400px 0px 600px;
+   position: relative;
+   width: 110px;
+   height: 110px;
+   background: transparent;
+   border: px solid #3c3c3c;
+   border-radius: 50%;
+   text-align: center;
+   line-height: 111px;
+   font-family: sans-serif;
+   color: #0099FF;
+   font-size: 15px;
+   letter-spacing: 3px;
+   text-transform: uppercase;
+   text-shadow: 0 0 20px #0099FF;
+   box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); 
+   background-color: black;
+}
+@keyframes animate{
+  0%{
+    transform: rotate(0deg);
+  }
+100%{
+ transform: rotate(370deg);
+ }
+}
+.content:before{
+   content: "";
+   position: absolute;
+   top: -3px;
+   left: -3px;
+   width: 100px;
+   height: 100px;
+   border: 3pxx solid transparent;
+   border-top: 5px solid #0099FF;
+   border-right: 5px solid #0099FF;
+   border-radius: 50%;
+   animation: animate 1s linear infinite;
+}
+@keyframes animate{ 
+ 0%{ transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+ }

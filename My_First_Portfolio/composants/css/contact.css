@@ -1,0 +1,316 @@
+body{
+    background-color: black;
+    position: relative;
+}
+title{
+    color: black;
+}
+*{
+    display: flex;
+    color: white;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.shine{
+    position: fixed;
+    margin-top: -210%;
+    width: 1400px;
+    height: 1380px;
+    transition: none;
+    z-index: 30;
+    animation: animate 0.3s linear 1;
+}
+.s{
+    position: fixed;
+    width: 1400px;
+    height: 690px;
+    margin: -10px 0 0 -50px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(100%);
+    }
+    100%{ 
+        transform: translateY(210%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.all{
+    width: 1300px;
+    height: 640px;
+    border: 20px solid transparent;
+    margin: -5px 0 0 -8px;
+}
+h1{
+    text-indent: 550px;  
+}
+.word{
+    color: #0099FF;
+    text-indent: 20px;
+}
+.part1a{
+    width: 1100px;
+    height: 500px;
+    margin: 100px 0 0 -710px;
+}
+.card6{
+    width: 350px;
+    height: 500px;
+}
+.card7{
+    width: 730px;
+    height: 500px;
+    margin-left: 30px;
+}
+h6{
+    padding-top: 30px;
+    position: absolute;
+    font-size: 18px;
+}
+.j{
+    width: 270px;
+    height: 60px;
+    position: absolute;
+}
+.joing1{
+    margin-top: 180px;
+}
+.joing2{
+    margin-top: 260px;
+}
+.joing3{
+    margin-top: 340px;
+}
+.i{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-size: cover;
+    transition: 1s all;
+}
+.icons5{
+    border-radius: 5px;
+    background-image: url("../photo/mail.png");
+    background-color: #0099FF;
+}
+.icons6{
+    border-radius: 5px;
+    background-image: url("../photo/phone.png");
+    background-color: #0099FF;
+}
+.word18{
+    margin: 20px 0 0 -60px;
+    position: absolute;
+}
+.word19{
+    margin: 10px 0 0 20px;
+}
+.icons1{
+    background-image: url("../photo/facebook.png");
+    background-color:  rgb(43, 42, 42);
+}
+.icons1:hover{
+    background-color: #0099FF;
+    transition: 1s all;
+}
+.icons2{
+    margin-left: 10px;
+    background-image: url("../photo/twitter.png");
+    background-color:  rgb(43, 42, 42);
+}
+.icons2:hover{
+    background-color: #0099FF;
+    transition: 1s all;
+}
+.icons3{
+    margin-left: 10px;
+    background-image: url("../photo/youtube.png");
+    background-color:  rgb(43, 42, 42);
+}
+.icons3:hover{
+    background-color: #0099FF;
+    transition: 1s all;
+}
+.icons4{
+    margin-left: 10px;
+    background-image: url("../photo/earth.png");
+    background-color:  rgb(43, 42, 42);
+}
+.icons4:hover{
+    background-color: #0099FF;
+    transition: 1s all;
+}
+.writte1{
+    width: 730px;
+    height: 70px;
+}
+input{
+    width: 219px;
+    height: 70px;
+    border-radius: 40px;
+    border: none;
+    text-indent: 20px;
+    font-size: 15px;
+    background-color:  rgb(43, 42, 42);
+    outline-color: #0099FF;
+}
+input:nth-child(2){
+    margin-left: 30px;
+}
+input:nth-child(3){
+    margin-left: 30px;
+}
+.writte2{
+    width: 730px;
+    height: 400px;
+    margin: 100px 0 0 0;
+    position: absolute;
+}
+textarea{
+    width: 716px;
+    height: 200px;
+    border-radius: 25px;
+    text-indent: 20px;
+    font-size: 15px;
+    border: 3px solid transparent;
+    background-color:  rgb(43, 42, 42);
+    outline-color: #0099FF;
+}
+textarea:active ,textarea:hover ,textarea:focus{
+    border: 3px solid #0099FF;
+}
+.touch{
+    width: 260px;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    font-size: 17px;
+    margin: 230px 0 0 -740px;
+    border: 3px solid #0099FF;
+    background-color: transparent;
+    overflow: hidden;
+    transform: scale(0.899999,0.8);
+}
+.error1{
+    position: absolute;
+    z-index: 10;
+}
+.dark1{
+    position: relative;
+    width: 294px;
+    height: 74px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    border-radius: 80px;
+    margin-left: 150px;
+    transition: 1s ease-in-out;
+}
+.trafficator{
+    background-color: #0099FF;
+    margin-left: 170px;
+    position: absolute;
+    transition: 1s ease-in-out;
+}
+img{
+    transform: scale(0.5);
+}
+.touch:hover  .dark1:not(hover){
+    margin-left: -6px;
+    transition: 1s all;
+    background-color: #0099FF;
+}
+.touch:hover  .trafficator:not(hover){
+    transform: rotate(-360deg);
+    transition: 1s ease-in-out;
+}
+a{
+    text-decoration: none;
+}
+.menu{
+    width: 80px;
+    height: 500px;
+    display: inline;
+    margin: 71px 0 0 30px;
+    position: fixed;
+}
+.t{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    z-index: 10;
+    overflow: hidden;
+}
+.t:hover{
+    overflow: visible;
+}
+.card{
+    overflow: hidden;
+    width: 200px;
+    margin-left: -100px;
+}
+.fade{
+    transition: 1s all;
+    color: transparent;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 10px;
+    font-size: 20px;
+    width: 200px;
+    margin-left: 80px;
+}
+.touch1{
+    margin-left: 100px;
+    background-image: url("../photo/home.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
+.touch1:hover ,.touch2:hover ,.touch3:hover ,.touch4:hover ,.touch5:hover ,.touch6:hover{
+    background-image: none;
+    background-color: #0099FF;
+}
+.touch1:hover .fade:not(hover) ,.touch2:hover .fade:not(hover) ,.touch3:hover .fade:not(hover) ,.touch4:hover .fade:not(hover) ,.touch5:hover .fade:not(hover) ,.touch6:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: -80px;
+    transition: 1s all;
+    color: white;
+}
+.touch2{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/man.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
+.touch3{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/work.png");
+    background-size: 99.5%;
+    background-color: rgb(43, 42, 42);
+}
+.touch4{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/contact.png");
+    background-size: 100%;
+    background-color: #0099FF;
+}
+.touch5{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/ties.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}

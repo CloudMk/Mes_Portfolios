@@ -1,0 +1,194 @@
+body{
+    background-color: black;
+}
+*{
+    display: flex;
+    color: white;
+    position: relative;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+}
+.shine{
+    position: fixed;
+    margin-top: -210%;
+    width: 1400px;
+    height: 1380px;
+    z-index: 30;
+    animation: animate 0.3s linear 1;
+}
+.k{
+    position: fixed;
+    width: 1400px;
+    height: 690px;
+    margin: -10px 0 0 -50px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(100%);
+    }
+    100%{ 
+        transform: translateY(210%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.all{
+    width: 1305px;
+    height: 850px;
+    border: 20px solid transparent;
+    margin: -5px 0 0 -8px;
+}
+.part1{
+    display: inline;
+}
+h1{
+    text-indent: 550px;  
+}
+.word{
+    color: #0099FF;
+    text-indent: 20px;
+}
+.s{
+    width: 330px;
+    height: 405px;
+    border-radius: 10px;
+    margin: 25px 0 0 25px;
+    float: left;
+}
+.side1{
+    margin-left: 125px;
+    background-color: rgb(43, 42, 42);
+}
+.side2{
+    background-color: rgb(43, 42, 42);
+}
+.side3{
+    background-color: rgb(43, 42, 42);
+    height: 435px;
+}
+.side4{
+    margin-left: 125px;
+    background-color: rgb(43, 42, 42);
+}
+.side5{
+    background-color: rgb(43, 42, 42);
+}
+.side6{
+    background-color: rgb(43, 42, 42);
+}
+.images{
+    width: 330px;
+    height: 230px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.images:hover{
+    transform: scale(1.02,1.02);
+}
+.s:hover h3:not(hover){
+    color: #0099FF;
+}
+.other{
+    background-color: #0099FF;
+    width: 330px;
+    height: 5px;
+    margin: 230px 0 0 0;
+    position: absolute;
+}
+h3{
+    margin: 250px 0 0 -310px;
+}
+h6{
+    margin: 310px 20px 0 20px;
+    position: absolute;
+}
+.long{
+    margin-top: 330px;
+}
+a{
+    text-decoration: none;
+}
+.menu{
+    width: 80px;
+    height: 500px;
+    display: inline;
+    margin: 71px 0 0 -72px;
+    position: fixed;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.t{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    z-index: 10;
+    overflow: hidden;
+}
+.t:hover{
+    overflow: visible;
+}
+.card{
+    overflow: hidden;
+    width: 200px;
+    margin-left: -100px;
+}
+.fade{
+    transition: 1s all;
+    color: transparent;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 10px;
+    font-size: 20px;
+    width: 200px;
+    margin-left: 80px;
+}
+.touch1{
+    margin-left: 100px;
+    background-image: url("../photo/home.png");
+    background-size: cover;
+}
+.touch1:hover ,.touch2:hover ,.touch3:hover ,.touch4:hover ,.touch5:hover ,.touch6:hover{
+    background-image: none;
+    background-color: #0099FF;
+}
+.touch1:hover .fade:not(hover) ,.touch2:hover .fade:not(hover) ,.touch3:hover .fade:not(hover) ,.touch4:hover .fade:not(hover) ,.touch5:hover .fade:not(hover) ,.touch6:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: -80px;
+    transition: 1s all;
+    color: white;
+}
+.touch2{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/man.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
+.touch3{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/work.png");
+    background-size: 99.5%;
+    background-color: rgb(43, 42, 42);
+}
+.touch4{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/contact.png");
+    background-size: 100%;
+    background-color: rgb(43, 42, 42);
+}
+.touch5{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/ties.png");
+    background-size: cover;
+    background-color: #0099FF;
+}

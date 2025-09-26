@@ -1,0 +1,536 @@
+body{
+    background-color: black;
+    position: relative;
+}
+*{
+    display: flex;
+    color: white;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+}
+.shine{
+    position: fixed;
+    display:inline;
+    margin-top: -160%;
+    width: 1400px;
+    height: 1380px;
+    animation: animate 0.3s linear 1;
+    z-index: 30;
+}
+.k{
+    position: absolute;
+    display: block;
+    width: 1400px;
+    height: 690px;
+}
+@keyframes animate{
+    0%{ 
+        transform: translateY(70%);
+    }
+    100%{ 
+        transform: translateY(160%);
+    }
+}
+.shine1{
+    background-color: #0099FF;
+}
+.shine2{
+    background-color: rgb(43, 42, 42);
+    margin-top: 680px;
+}
+.all{
+    width: 1305px;
+    height: 1810px;
+    border: 20px solid black;
+    margin: -5px 0 0 -8px;
+}
+h1{
+    font: 55px fantasy;
+    color: white;
+    text-align: center;
+    text-indent: 500px;
+}
+.word{
+    color: #0099FF;
+    text-indent: 20px;
+}
+a{
+    text-decoration: none;
+}
+.card1{
+    width: 250px;
+    height: 430px;
+    margin: 150px 0 0 -670px;
+    display: inline-block;
+    text-align: justify;
+    text-indent: 5px;
+}
+.touch{
+    width: 300px;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    font-size: 17px;
+    margin: 10px 0 0 -10px;
+    border: 3px solid #0099FF;
+    background-color: transparent;
+    overflow: hidden;
+    transform: scale(0.899999,0.8);
+}
+.error1{
+    position: absolute;
+    z-index: 10;
+}
+.dark1{
+    position: relative;
+    width: 294px;
+    height: 74px;
+    text-align: center;
+    align-items: center;
+    text-indent: 20px;
+    border-radius: 80px;
+    margin-left: 150px;
+    transition: 1s ease-in-out;
+}
+.trafficator{
+    background-color: #0099FF;
+    margin-left: 170px;
+    position: absolute;
+    transition: 1s ease-in-out;
+}
+img{
+    transform: scale(0.5);
+}
+.touch:hover  .dark1:not(hover){
+    margin-left: -6px;
+    transition: 1s all;
+    background-color: #0099FF;
+}
+.touch:hover  .trafficator:not(hover){
+    transform: rotate(-360deg);
+    transition: 1s ease-in-out;
+}
+sup{
+    margin: 0 5px 0 -7px;
+}
+.card2{
+    width: 250px;
+    height: 430px;
+    margin: 150px 0 0 30px;
+    text-indent: 5px;
+    display: inline;
+}
+.word12{
+    padding-top: 80px;
+}
+.card3{
+    width: 580px;
+    height: 430px;
+    margin: 150px 0 0 30px;
+    display: inline;
+    float: left;
+}
+.card3 > div{
+    width: 275px;
+    height: 200px;
+    border: 1px solid #0099FF;
+    border-radius: 10px;
+    text-indent: 30px;
+}
+.power{
+    margin-left: -500px;
+    color: #0099FF;
+}
+.word3{
+    margin-left: -450px;
+    color: #0099FF;
+}
+.word4{
+    margin: 120px 0 0 -100px;
+}
+.word5{
+    margin-left: -70px;
+}
+.word6{
+    margin: 120px 0 0 -107px;
+}
+.word7{
+    margin-left: -90px;
+}
+.word8{
+    margin: 120px 0 0 -75px;
+}
+.word9{
+    margin-left: -50px;
+}
+.word10{
+    margin: 120px 0 0 -115px;
+}
+.word11{
+    margin-left: -65px;
+}
+.formation2{
+    float: right;
+    margin-top: -203px;
+}
+.formation3{
+    margin-top: 25px;
+}
+.formation4{
+    float: right;
+    margin-top: -200px;
+}
+.title{
+    margin: 600px 0 0 -650px;
+}
+.word13{
+    text-align: center;
+}
+.card4{
+    width: 1100px;
+    height: 500px;
+    margin: 670px 0 0 -590px;
+}
+.card4 > div{
+    width: 138px;
+    height: 138px;
+    border-radius: 50%;
+    position: absolute;
+    text-indent: 50px;
+    align-items: center;
+    font-size: 35px;
+    border: 6px solid rgb(43, 42, 42);
+}
+.word14{
+    position: relative;
+    margin-top: 240px;
+    font-size: 20px;
+    text-indent: -90px;
+}
+.circle1{
+    margin: 30px 0 0 80px;
+}
+.circle1::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-bottom: 10px solid #0099FF;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle2{
+    margin: 30px 0 0 340px;
+}
+.circle2::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle3{
+    margin: 30px 0 0 600px;
+}
+.circle3::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle3::after{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(0deg);
+}
+.circle4{
+    margin: 30px 0 0 860px;
+}
+.circle4::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 55px;
+    width: 1px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-top: 10px solid #0099FF;
+    border-radius: 30px;
+}
+.circle5{
+    margin: 280px 0 0 80px;
+}
+.circle5::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle5::after{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-30deg);
+}
+.circle6{
+    margin: 280px 0 0 340px;
+}
+.circle6::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-bottom: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle6::after{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-bottom: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+.circle7{
+    margin: 280px 0 0 600px;
+}
+.circle7::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.circle7::after{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-35deg);
+}
+.circle8{
+    margin: 280px 0 0 860px;
+}
+.circle8::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    width: 134px;
+    height: 134px;
+    border: 10px solid transparent;
+    border-right: 10px solid #0099FF;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+.title2{
+    position: absolute;
+    margin: 1220px 0 0 500px;
+}
+.card5{
+    width: 1100px;
+    height: 500px;
+    margin: 1300px 0 0 -1100px;
+    position: absolute;
+    display: inline;
+}
+.s{
+    width: 530px;
+    height: 150px;
+    border-left: 3px solid rgb(43, 42, 42);
+    margin-top: 16.5px;
+}
+.side2{
+    float: right;
+    margin-top: -150px;
+}
+.side4{
+    float: right;
+    margin-top: -150px;
+}
+.side6{
+    float: right;
+    margin-top: -150px;
+}
+.round{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #0099FF;
+    margin: -10px 0 0 -25px;
+    background-size: 95%;
+    background-image: url("../photo/study.png");
+}
+.r{
+    background-image: none;
+}
+.image{
+    transform: scale(0.8);
+    animation: move 2s linear infinite;
+}
+@keyframes move {
+    0% {  transform: rotate(0deg) scale(0.8);
+}
+    100% { transform: rotate(360deg) scale(0.8);}
+}
+.image2{
+    transform: scale(0.5);
+    margin-left: -50px;
+}
+h5{
+    margin-left: 20px;
+    margin-top: 3px;
+    background-color: rgb(43, 42, 42);
+    height: 15px;
+    width: auto;
+    border-radius: 20px;
+}
+.word15{
+    text-indent: -120px;
+    padding-top: 13px;
+}
+.word16{
+    margin-left: -90px;
+}
+.word17{
+    margin-left: -50px;
+}
+h6{
+    position: absolute;
+    margin: 65px 0 0 30px;
+    font-size: 11px;
+}
+.menu{
+    width: 80px;
+    height: 500px;
+    display: inline;
+    position: fixed;
+    margin: 71px 0 0 40px;
+}
+.t{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    z-index: 10;
+    overflow: hidden;
+}
+.t:hover{
+    overflow: visible;
+}
+.card{
+    overflow: hidden;
+    width: 200px;
+    margin-left: -100px;
+}
+.fade{
+    transition: 1s all;
+    color: transparent;
+    height: 80px;
+    border-radius: 80px;
+    text-align: center;
+    align-items: center;
+    text-indent: 10px;
+    font-size: 20px;
+    width: 200px;
+    margin-left: 80px;
+}
+.touch1{
+    margin-left: 100px;
+    background-image: url("../photo/home.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
+.touch1:hover ,.touch2:hover ,.touch3:hover ,.touch4:hover ,.touch5:hover ,.touch6:hover{
+    background-image: none;
+    background-color: #0099FF;
+}
+.touch1:hover .fade:not(hover) ,.touch2:hover .fade:not(hover) ,.touch3:hover .fade:not(hover) ,.touch4:hover .fade:not(hover) ,.touch5:hover .fade:not(hover) ,.touch6:hover .fade:not(hover){
+    background-color: #0099FF;
+    margin-left: -80px;
+    transition: 1s all;
+    color: white;
+}
+.touch2{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/man.png");
+    background-size: cover;
+    background-color: #0099FF;
+}
+.touch3{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/work.png");
+    background-size: 99.5%;
+    background-color: rgb(43, 42, 42);
+}
+.touch4{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/contact.png");
+    background-size: 100%;
+    background-color: rgb(43, 42, 42);
+}
+.touch5{
+    margin-top: 25px;
+    margin-left: 100px;
+    background-image: url("../photo/ties.png");
+    background-size: cover;
+    background-color: rgb(43, 42, 42);
+}
